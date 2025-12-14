@@ -1,0 +1,154 @@
+/* HEADER BACKGROUND */
+.energy-header {
+  background: linear-gradient(
+    to right,
+    #0c0c0c 0%,
+    #111111 55%,
+    #ff9800 55%,
+    #ff9800 100%
+  );
+  padding: 18px 0;
+}
+
+/* LOGO */
+.energy-logo {
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: #ffffff !important;
+}
+
+/* NAV LINKS */
+.energy-header .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.energy-header .nav-link:hover,
+.energy-header .nav-link.active {
+  color: #ff9800;
+}
+
+/* LOGIN BUTTON */
+.energy-login-btn {
+  background: transparent;
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
+  border-radius: 25px;
+  padding: 6px 20px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.energy-login-btn:hover {
+  background: #ffffff;
+  color: #ff9800;
+}
+
+/* MOBILE */
+@media (max-width: 991px) {
+  .energy-header {
+    background: #111111;
+  }
+
+  .energy-login-btn {
+    margin-top: 10px;
+  }
+}
+
+
+/* MAIN BANNER */
+.energy-banner {
+  background: linear-gradient(
+    to right,
+    #0b0b0b 0%,
+    #111111 55%,
+    #ff9800 55%,
+    #ff9800 100%
+  );
+  color: #fff;
+  overflow: hidden;
+}
+
+/* LEFT SECTION */
+.banner-left {
+  z-index: 2;
+}
+
+.banner-title {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.banner-text {
+  max-width: 420px;
+  margin: 25px 0;
+  color: #cfcfcf;
+  font-size: 15px;
+}
+
+/* BUTTON */
+.banner-btn {
+  background: #ff9800;
+  color: #000;
+  border-radius: 30px;
+  padding: 10px 28px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s;
+}
+
+.banner-btn:hover {
+  background: #ffffff;
+  color: #ff9800;
+}
+
+/* CAN IMAGE */
+.energy-can {
+  width: 500px;
+  transform: rotate(-10deg);
+  /* margin-top: 40px; */
+  filter: drop-shadow(0 25px 40px rgba(0,0,0,0.5));
+  /* margin-right: 300px; */
+  /* border: 2px solid red; */
+}
+
+/* RIGHT SECTION */
+.banner-right {
+  color: #fff;
+}
+
+.drink-item {
+  border-bottom: 1px solid rgba(255,255,255,0.4);
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+}
+
+.drink-item h5 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.drink-item p {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .energy-banner {
+    background: #111;
+    text-align: center;
+  }
+
+  .energy-can {
+    /* margin: 40px auto; */
+    transform: rotate(0deg);
+  }
+
+  .banner-title {
+    font-size: 48px;
+  }
+}
